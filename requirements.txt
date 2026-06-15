@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+psutil
+scikit-learn
+numpy
+pandas
+streamlit
+requests
+python-multipart
